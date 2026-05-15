@@ -1,0 +1,21 @@
+# R
+
+# Historial de R (comandos ejecutados, historial de consola)
+.Rhistory
+# Guarda variables, objetos, etc
+.RData
+# Guarda las configuraciones locales
+.Rproj.user/
+
+#Python
+
+# Archivos compilados internos
+__pycache__/
+
+*.pyc
+#Entornos virtuales
+venv/
+
+
+output/
+results/
